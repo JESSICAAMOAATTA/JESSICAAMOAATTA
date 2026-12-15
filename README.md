@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on cool projects
+big ideas, tiny bugs, and questionable commits.
 
 
 ## 🌐 Socials:
