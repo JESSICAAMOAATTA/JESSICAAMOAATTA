@@ -1,5 +1,5 @@
 # 💫 About Me:
-big ideas, tiny bugs, and questionable commits.
+big ideas, tiny bugs, and questionable but cute commits.
 
 
 ## 🌐 Socials:
